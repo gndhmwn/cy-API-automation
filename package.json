@@ -1,0 +1,12 @@
+{
+  "name": "cypress-reqres-api-js",
+  "version": "1.0.0",
+  "description": "API automation for reqres.in using Cypress (JavaScript, Fixtures, POM).",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}

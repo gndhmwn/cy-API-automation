@@ -1,0 +1,15 @@
+{
+  "createUser": {
+    "name": "morpheus",
+    "job": "leader"
+  },
+  "updateUser": {
+    "name": "neo",
+    "job": "chosen one"
+  },
+  "partialUpdateUser": {
+    "job": "zion resident"
+  },
+  "userId": 3,
+  "unknownUserId": 23
+}
